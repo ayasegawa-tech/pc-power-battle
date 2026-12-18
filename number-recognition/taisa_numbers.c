@@ -1,0 +1,1 @@
+long x=0x6FFF86FCFD59DBE0,n,i,m=13;main(j){scanf("%d",&n);for(;i<28;i++){for(j=0;j<28;j++){putchar(i%m&&j%m||j>m||!(((n?x>>(n*7-7):125)>>(i%m?3+j/m*2+i/m:i/m))&1)?48:49);}puts("");}}
