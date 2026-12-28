@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "id": "taisa",
+      "name": "taisa",
+      "chaser": "tournament/submissions/taisa_chaser.py",
+      "runner": "tournament/submissions/taisa_runner.py"
+    },
+    {
+      "id": "ichinose",
+      "name": "ichinose",
+      "chaser": "tournament/submissions/ichinose_chaser.py",
+      "runner": "tournament/submissions/ichinose_runner.py"
+    },
+    {
+      "id": "ayu",
+      "name": "ayu",
+      "chaser": "tournament/submissions/ayu_chaser.py",
+      "runner": "tournament/submissions/ayu_runner.py"
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "game": {
+    "num_chasers": 5,
+    "num_runners": 10,
+    "max_speed": 0.02,
+    "capture_distance": 0.02,
+    "max_turns": 10000
+  },
+  "match_timeout_seconds": 300,
+  "working_directory": "tournament/submissions",
+  "assets": [
+    "tournament/submissions/trained_q_05.pth"
+  ]
+}

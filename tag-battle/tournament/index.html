@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TAG BATTLE — 本番リーグ</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body>
+<header><div class="eyebrow">OFFICIAL LEAGUE / 3 PLAYERS / 10 SEEDS</div><h1>TAG BATTLE<span>本番リーグ</span></h1><p>3人が持ち寄る、3つの鬼と3つの逃走戦略。自分同士を除く総当たり。</p></header>
+<main>
+<section class="control panel"><div><div class="eyebrow">MATCH CONTROL</div><h2 id="next-title">大会を読み込み中…</h2><p id="next-detail"></p></div><button id="run" disabled>次の1試合を実行して観戦 ↗</button><div class="progress"><span id="progress-label">0 / 60 試合</span><progress id="progress" max="60" value="0"></progress></div><p id="message" role="status" aria-live="polite"></p><div id="latest"></div></section>
+<p id="rules" class="rules"></p>
+<div class="boards"><section class="panel"><div class="eyebrow red">CHASER / SMALLER IS BETTER</div><h2>鬼の順位</h2><table><thead><tr><th>順位</th><th>参加者</th><th>中央値</th><th>試合</th></tr></thead><tbody id="chasers"></tbody></table></section><section class="panel"><div class="eyebrow blue">RUNNER / LARGER IS BETTER</div><h2>逃走者の順位</h2><table><thead><tr><th>順位</th><th>参加者</th><th>中央値</th><th>試合</th></tr></thead><tbody id="runners"></tbody></table></section></div>
+<section class="panel"><div class="eyebrow">MATCHUP MEDIANS</div><h2>カード別の中央値</h2><div class="table-wrap"><table id="matrix"></table></div><p class="note">行がchaser、列がrunner。自分同士の対戦はありません。</p></section>
+<section><div class="section-heading"><div><div class="eyebrow">SCHEDULE & REPLAYS</div><h2>全60試合</h2></div><a href="/results.json" download>結果JSONを保存 ↓</a></div><div id="schedule"></div></section>
+<footer>1クリックで1試合だけ実行します。ページを開く・再読み込みするだけでは実行されません。<br>途中の順位は暫定。全20試合終了後に各戦略の順位が確定します。中央値が同じ場合は同順位です。</footer>
+</main></body></html>
