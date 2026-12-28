@@ -32,13 +32,3 @@ MNIST の学習，推論ともに企画の都合上，二値化したものに�
 
 - 出典は Yann LeCun、Corinna Cortes、Christopher J. C. Burges の [The MNIST Database of Handwritten Digits](http://yann.lecun.com/exdb/mnist/) です。
 - [Creative Commons 表示–継承 3.0（CC BY-SA 3.0）](https://creativecommons.org/licenses/by-sa/3.0/) に基づき、二値化とテキスト化を施したサンプルを同じライセンスで配布します。[MNIST のライセンス情報](https://keras.io/api/datasets/mnist/)
-
-## train_gray.py
-
-[Web サイト上に置くデモ](https://star-code.net/projects/digit-classification)用に，二値化せずに訓練を行います．
-
-`best_model_gray.pth` が生成されます．
-
-## convert_to_bin.py
-
-`best_model_gray.pth` を生成した状態で，このプログラムを実行すると，`model_weights.bin` と `model_shapes.json` が生成されます．
